@@ -1,0 +1,23 @@
+[package]
+name = "igaming-tools"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+description = "Blocking client for the iGaming Tools REST API: online slot specs, studios, regulators and industry news as JSON"
+license = "MIT"
+homepage = "https://i-gaming.tools/"
+documentation = "https://docs.rs/igaming-tools"
+repository = "https://github.com/igamingtools/igaming-tools-rs"
+readme = "README.md"
+keywords = ["igaming", "slots", "api", "client", "gambling"]
+categories = ["api-bindings"]
+include = ["src/**/*", "tests/**/*", "examples/**/*", "Cargo.toml", "Cargo.lock", "README.md", "LICENSE"]
+
+[lib]
+name = "igaming_tools"
+
+[dependencies]
+ureq = { version = "2.9", default-features = false, features = ["tls"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+url = "2.5"
